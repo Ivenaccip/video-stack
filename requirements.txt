@@ -15,6 +15,8 @@ requests==2.32.5
 jsonschema==4.26.0
 faster-whisper==1.2.1
 ctranslate2==4.8.1
+# PyAV: faster-whisper 1.2.1 llama av.open(..., metadata_errors=...), que av 19 ya no acepta
+av==18.1.1
 
 # --- rama shorts (detección de contenido / reframe)
 mediapipe==0.10.35
